@@ -1,0 +1,10 @@
+data/gtfs_raw/*
+!data/gtfs_raw/.gitkeep
+data/processed/
+data/clean/
+data/transformed/
+outputs/*
+!outputs/.gitkeep
+__pycache__/
+*.pyc
+venv/
